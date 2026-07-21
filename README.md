@@ -242,27 +242,22 @@ Debug issues, handle edge cases, and improve functionality.
 
 # 📈 Future Roadmap
 
-Future learning goals:
+My future learning goals focus on progressing from Python development toward Artificial Intelligence.
 
 ## Software Development
-
 - Advanced Python concepts
-- Database integration
-- GUI applications
-- Web development
+- Databases and SQL
 - REST APIs
-- Software architecture
+- Software development practices
 
 ## Artificial Intelligence
-
-- NumPy
-- Pandas
+- NumPy and Pandas
 - Data Analysis
 - Machine Learning
 - Deep Learning
 - AI-based applications
 
----
+The goal is to continuously transform programming knowledge into practical software and AI solutions.
 
 # 🧰 Tools & Environment
 
