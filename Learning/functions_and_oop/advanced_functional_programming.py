@@ -40,11 +40,16 @@ print(a)
 
 
 ### LAMBDA ###
+# def → Create a reusable function with multiple lines.
+# lambda → Create a short, one-line function for temporary use.
+
 def double(x):
    return x*2
 
 print(double(45))
 
+# We use lambda when we need a short, simple function that we don't want to define with def.
+# lambda arguments: expression
 
 double = lambda x: x*2 # above function can be written like this
 print(double(45))
@@ -58,6 +63,12 @@ print(avg(7, 9, 4))
 
 
 ### MAP ###
+
+# Purpose
+# map() applies the same operation to every item in an iterable.
+# Think of it as:
+# "Go through every element and transform it."
+
 def cube(x):
    return (x*x*x)
 
@@ -67,10 +78,27 @@ l = [1, 3, 2, 7, 5, 4]
 new = list(map (cube,l))  # map keyword is used to perform specific fucntion on a list, tuple
 print(new)
 
- 
+ # without map
+numbers = [1,2,3,4]
+result = []
+for num in numbers:
+    result.append(num * 2)
+print(result)
+
+# With map()
+
+numbers = [1,2,3,4]
+result = list(map(lambda x: x * 2, numbers))
+print(result)
+
+
 
 ### FILTER ###
 
+# Purpose
+# filter() removes elements that don't satisfy a condition.
+# Think of it as
+# "Check every item. Keep it only if the condition is True."
 
 def filter1(a):
    return a >4 
@@ -87,6 +115,32 @@ l = ["hell", "hello", "hi", "hello"]
 new = list(filter(filter1,l))
 print(new)
 
+# Without filter
+
+result = []
+for num in numbers:
+    if num % 2 == 0:
+        result.append(num)
+print(result)
+
+
+# With filter
+
+numbers = [1,2,3,4,5,6]
+result = list(filter(lambda x: x % 2 == 0, numbers))
+print(result)
+
+
+
+### sorted() ###
+
+ # Arrange data
+# Purpose
+# Arrange items in ascending or descending order.
+# Simple example
+
+numbers = [8,2,6,1]
+print(sorted(numbers))
 
 
 ### REDUCE ###
