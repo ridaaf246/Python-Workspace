@@ -72,7 +72,6 @@ Python-Learning-to-Applications/
 └── Projects/
     │
     ├── core-applications/
-    │
     └── mini-projects/
 ```
 
