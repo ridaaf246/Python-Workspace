@@ -144,7 +144,18 @@ print(sorted(numbers))
 
 
 ### REDUCE ###
+# reduce() is used to combine all elements of an iterable into a single value.
 
+# Without reduce()
+l = [1, 3, 2, 7, 5, 4]
+total = 0
+for i in l:
+    total = total + i
+    
+print(total)
+
+
+# With reduce()
 from functools import reduce
 
 def sum(x, y):
@@ -221,3 +232,10 @@ print (dir(x))
 a = x.__add__((4, 5, 6))
 print(a)
 
+
+
+
+
+# map() → Change every item.
+# filter() → Remove unwanted items.
+# reduce() → Combine everything into one final result.
