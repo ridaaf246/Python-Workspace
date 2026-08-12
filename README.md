@@ -274,7 +274,7 @@ The goal is to continuously transform programming knowledge into practical softw
 Clone the repository:
 
 ```bash
-git clone https://github.com/ridaaf246/Python-Learning-to-Applications.git
+git clone https://github.com/ridaaf246/Python-Workspace-Hub.git
 ```
 
 Navigate into the repository:
