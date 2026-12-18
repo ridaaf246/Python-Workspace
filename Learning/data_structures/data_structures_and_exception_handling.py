@@ -354,6 +354,10 @@ marks = [12, 43, 54, 65, 23, 34, 69]
 
 for  idx, mark in enumerate(marks):
     print( idx, mark)
+
+
+
+
     if idx == 6:
         print("Highest marks")
 
